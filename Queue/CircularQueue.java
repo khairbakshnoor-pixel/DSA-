@@ -1,10 +1,10 @@
 public class CircularQueue {
-    private  int rear;
-    private  int front;
-    private  int size;
-    private int [] arr;
+    int [] arr;
+    int rear;
+    int front;
+    int size;
 
-    public  CircularQueue(int capacity){
+    public  CircularQueue1(int capacity){
         arr=new int[capacity];
         front=0;
         rear=-1;

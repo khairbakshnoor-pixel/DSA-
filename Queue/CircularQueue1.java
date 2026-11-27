@@ -1,4 +1,4 @@
-public class CircularQueue {
+public class CircularQueue1 {
     int [] arr;
     int rear;
     int front;

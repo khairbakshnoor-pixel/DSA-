@@ -1,7 +1,7 @@
 public class Queuemain {
 
     public static void main(String[] args) {
-        SimpleQueue s1=new SimpleQueue(10);
+        SimpleQueue1 s1=new SimpleQueue1(10);
         s1.enque(10);
         s1.enque(20);
         s1.enque(30);
