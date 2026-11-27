@@ -1,8 +1,8 @@
-public class Queuemain {
+public class Queuemain1 {
     
      public static void main(String[] args){
 LinearQueue l1=new LinearQueue(10);
-CircularQueue c1=new CircularQueue(10);
+CircularQueue1 c1=new CircularQueue1(10);
 l1.enque(10);
 l1.enque(20);
 l1.enque(30);

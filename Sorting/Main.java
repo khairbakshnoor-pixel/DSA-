@@ -1,4 +1,3 @@
-
 public class Main {
     static void mergesort(int[] arr, int si, int ei) {
         if (si >= ei) {
