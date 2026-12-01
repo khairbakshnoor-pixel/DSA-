@@ -2,6 +2,22 @@
 import java.util.Scanner;
 
 public class Main {
+      static class Patient {
+      int id;
+      String name;
+      int age;
+      String diagnosis;
+      String status = "Waiting";
+      int doctorIndex = -1;
+      Patient next;
+
+      Patient(int id, String name, int age, String diagnosis) {
+         this.id = id;
+         this.name = name;
+         this.age = age;
+         this.diagnosis = diagnosis;
+      }
+   }
    static final int MAX_QUEUE = 10;
    static final int MAX_STACK = 50;
    static final int MAX_RECORDS = 100;
@@ -587,21 +603,6 @@ public class Main {
       sc = new Scanner(System.in);
    }
 
-   static class Patient {
-      int id;
-      String name;
-      int age;
-      String diagnosis;
-      String status = "Waiting";
-      int doctorIndex = -1;
-      Patient next;
 
-      Patient(int id, String name, int age, String diagnosis) {
-         this.id = id;
-         this.name = name;
-         this.age = age;
-         this.diagnosis = diagnosis;
-      }
-   }
 }
 
