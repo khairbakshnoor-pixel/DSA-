@@ -18,7 +18,7 @@ public class HospitalManagement {
     
     static class Patient {
 
-        // Unique patient number, e.g. 1001. "int" = whole number.
+        
         int id;
 
         // Patient's full name. "String" = text.
@@ -195,31 +195,18 @@ public class HospitalManagement {
     // void   : it returns nothing.
     // String[] args : command-line arguments (not used, but required by Java).
     public static void main(String[] args) {
-
-        // Stores the menu option the user picks.
         int choice;
 
-        // Print a title banner. println prints text and then a new line.
+
         System.out.println("=========================================");
         System.out.println("     HOSPITAL MANAGEMENT SYSTEM");
         System.out.println("=========================================");
-
-        // do-while: the body runs at least once (we must show the menu at
-        // least once) and the condition is checked AFTER the body.
         do {
-            // Display the list of options.
+           
             showMenu();
-
-            // Ask for a number from 1 to 12. readInt keeps asking until the
-            // input is valid, so "choice" is always in range.
             choice = readInt("Enter your choice (1-12): ", 1, 12);
 
-            // Print an empty line for spacing.
             System.out.println();
-
-            // switch: jump to the case that matches the value of "choice".
-            // We use switch (not many if-else) because we compare ONE
-            // variable with many fixed values; it is cleaner to read.
             switch (choice) {
                 // Each case calls one function. "break" stops execution here;
                 // without break, Java would "fall through" into the next case.
@@ -236,12 +223,9 @@ public class HospitalManagement {
                 case 11: viewAllRecords();       break;
                 case 12: System.out.println("Thank you. Goodbye!"); break;
             }
-            // Keep repeating until the user chooses 12 (Exit).
+            
         } while (choice != 12);
     }
-
-    // Prints the menu. It is its own function so main stays short and the
-    // display code is separated from the logic.
     static void showMenu() {
         System.out.println();
         System.out.println("------------------ MENU ------------------");
