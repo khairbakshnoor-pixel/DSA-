@@ -15,7 +15,7 @@ public class HospitalManagement {
     // "static class" = a nested class that does not need an object of the outer
     // class. We need static here because main() is static and we never create
     // a HospitalManagement object, so a non-static inner class could not be
-    // created from main().
+    
     static class Patient {
 
         // Unique patient number, e.g. 1001. "int" = whole number.
