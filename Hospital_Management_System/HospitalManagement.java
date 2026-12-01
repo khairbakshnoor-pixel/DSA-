@@ -352,6 +352,7 @@ public class HospitalManagement {
     static boolean enqueue(Patient p) {
         // Full check using the counter.
         if (queueSize == MAX_QUEUE) {
+            System.out.println("Queue Over flow");
             return false;
         }
         // Move rear one step forward. "% MAX_QUEUE" wraps it back to 0 after
@@ -368,6 +369,7 @@ public class HospitalManagement {
     // Returns null if the queue is empty.
     static Patient dequeue() {
         if (queueSize == 0) {
+        System.out.println("Queue Underflow");
             return null;
         }
         // Take the first patient.
